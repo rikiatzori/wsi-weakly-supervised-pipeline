@@ -1,0 +1,35 @@
+==================================================
+METRICHE GLOBALI SUI VALIDATION FOLD (tutti insieme)
+==================================================
+Accuracy: 0.5192
+F1-score (weighted): 0.4299
+Sensitivity (SM): 0.2000
+Precision (weighted): 0.4655
+Balanced accuracy: 0.3733
+MCC: 0.1372
+ROC-AUC (macro): 0.5275
+Specificity SN: 0.5111, SM: 0.5714, STUMP: 0.0000
+Confusion matrix (global):
+[[23  2  0]
+ [16  4  0]
+ [ 6  1  0]]
+FINE CROSS_VALIDATION
+==================================================
+
+==================================================
+RISULTATI FINALI SUL TEST INDIPENDENTE
+==================================================
+accuracy: 0.6667
+f1_weighted: 0.6204
+sensitivity_sm: 1.0000
+precision_weighted: 0.6167
+balanced_accuracy: 0.5333
+mcc: 0.4429
+confusion_matrix:
+[[3 2 0]
+ [0 3 0]
+ [1 0 0]]
+roc_auc_macro: 0.6481
+specificity_sn: 0.7500
+specificity_sm: 0.6000
+specificity_stump: 0.0000

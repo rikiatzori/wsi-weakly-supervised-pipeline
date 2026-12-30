@@ -1,0 +1,44 @@
+# Repository esterni: si riscaricano dai link nel README
+/trident/
+/MIL-Lab/
+
+# Pesi dei modelli
+/model_weight/
+*.pth
+*.pt
+*.bin
+*.ckpt
+*.safetensors
+
+# Dati (restano sul server)
+*.svs
+*.tif
+*.tiff
+*.ndpi
+*.mrxs
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.xlsx
+*.xls
+
+# File vuoti o vecchie bozze
+/python
+/import config.txt
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Credenziali e sistema
+.env
+*.pem
+*.key
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/

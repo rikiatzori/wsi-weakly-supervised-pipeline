@@ -1,0 +1,17 @@
+==================================================
+RISULTATI FINALI SUL TEST INDIPENDENTE
+==================================================
+accuracy: 0.4444
+f1_weighted: 0.4364
+sensitivity_sm: 0.3333
+precision_weighted: 0.4444
+balanced_accuracy: 0.3111
+mcc: -0.0233
+confusion_matrix:
+[[3 1 1]
+ [2 1 0]
+ [1 0 0]]
+roc_auc_macro: 0.6380
+specificity_sn: 0.5000
+specificity_sm: 0.5000
+specificity_stump: 0.0000

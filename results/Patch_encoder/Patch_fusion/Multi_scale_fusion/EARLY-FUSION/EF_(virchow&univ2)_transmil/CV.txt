@@ -1,0 +1,42 @@
+==================================================
+Metriche globali
+==================================
+  Accuracy : 0.6538
+  F1-score : 0.6105
+  Sensitivity (SM) : 0.6000
+  Precision : 0.6015
+  Balanced accuracy : 0.4933
+  MCC : 0.4042
+  ROC-AUC : 0.7156
+  Specificity : - SN 0.6111 , - SM 0.8000 , - STUMP 0.0000
+  Confusion matrix :
+[[22  2  1]
+ [ 8 12  0]
+ [ 6  1  0]]
+=================================================
+
+
+
+
+==================================================
+
+Metriche finali di test su dataset indipendente
+==================================
+  Accuracy : 0.7778
+  F1-score : 0.7717
+  Sensitivity (SM) : 0.6667
+  Precision : 0.7963
+  Balanced accuracy : 0.5556
+  MCC : 0.6061
+  ROC-AUC : 0.8333
+  Specificity : - SN 0.8333 , - SM 1.0000 , - STUMP 0.0000
+  Confusion matrix :
+[[5 0 0]
+ [0 2 1]
+ [1 0 0]]
+=================================================
+
+
+Pesi degli encoder nella weighted fusion (softmax):
+  univ2: 0.5034
+  virchow: 0.4966

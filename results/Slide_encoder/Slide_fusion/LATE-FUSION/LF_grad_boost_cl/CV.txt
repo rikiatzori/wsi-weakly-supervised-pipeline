@@ -1,0 +1,12 @@
+Accuracy: 0.5556
+F1-score (weighted): 0.5037
+Sensitivity (SM): 0.3333
+Precision (weighted): 0.4841
+Balanced accuracy: 0.3778
+MCC: 0.1115
+ROC-AUC (macro): 0.8796
+Specificity SN: 0.5714, SM: 0.5000, STUMP: 0.0000
+Confusion matrix (global):
+[[4 1 0]
+ [2 1 0]
+ [1 0 0]]

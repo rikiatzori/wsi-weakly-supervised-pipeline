@@ -1,0 +1,36 @@
+==================================================
+Metriche globali
+==================================
+  Accuracy : 0.6154
+  F1-score : 0.5783
+  Sensitivity (SM) : 0.5500
+  Precision : 0.5705
+  Balanced accuracy : 0.4633
+  MCC : 0.3328
+  ROC-AUC : 0.6695
+  Specificity : - SN 0.6000 , - SM 0.7333 , - STUMP 0.0000
+  Confusion matrix :
+[[21  3  1]
+ [ 8 11  1]
+ [ 6  1  0]]
+=================================================
+
+
+
+==================================================
+
+Metriche finali di test su dataset indipendente
+==================================
+  Accuracy : 0.7778
+  F1-score : 0.7296
+  Sensitivity (SM) : 0.6667
+  Precision : 0.7302
+  Balanced accuracy : 0.5556
+  MCC : 0.6130
+  ROC-AUC : 0.8167
+  Specificity : - SN 0.7143 , - SM 1.0000 , - STUMP 0.0000
+  Confusion matrix :
+[[5 0 0]
+ [1 2 0]
+ [1 0 0]]
+=================================================

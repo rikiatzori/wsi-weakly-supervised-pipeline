@@ -1,0 +1,10 @@
+timestamp: 2026-05-18 01:55:02
+python: 3.10.20
+torch: 2.5.1+cu121
+cuda: 12.1
+sklearn: 1.7.2
+numpy: 1.26.4
+pandas: 2.3.3
+h5py: 3.16.0
+mil_lab_commit: dfc3c17ca6876a8f9bd33a9162c40f2c22631d9d
+trident_commit: 78d7002f1f8087edb8f18a067be92897b4ac0e8e
